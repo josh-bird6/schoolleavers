@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T12:25:00Z",
+  "_captured_run_id": "r_5fbfa370c8594e79be3c5a886f709715",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote HESA_merged_names_1819 (5 rows, 12 columns).",
+    "NOTE: Wrote HESA_schoolleavers_1819 (5 rows, 14 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

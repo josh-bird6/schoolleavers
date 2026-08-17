@@ -1,0 +1,8 @@
+                              College school-leaver matches with subject-1 classification
+
+  scno                              fullname  sclass1                                subject_1  schoolleaver  match
+SC0001  ALICEM235MACDONALDFemale       15403  CA       Computing and ICT                                   1      1
+SC0002  ROBERTS530SMITHMale       15168       JA       Art and design                                      1      1
+SC0003  FIONAC514CAMPBELLFemale       15361   AA       Business, management and administration             1      1
+SC0005  EMMAS363STEWARTFemale       15309     PH       Care                                                1      1
+

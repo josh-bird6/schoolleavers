@@ -1,0 +1,9 @@
+                             School leavers merged with SIMD deprivation decile by postcode
+
+husid    pcode      school_type  simd16_decile  simd16_quintile
+H0001  AB101AB  Local Authority              8                4
+H0002  DD26HN   Independent                  3                2
+H0004  EH13AA   Local Authority              9                5
+H0003  G206LT   Local Authority              1                1
+H0005  KA71DR   Local Authority              5                3
+

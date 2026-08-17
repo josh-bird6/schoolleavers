@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T12:20:00Z",
+  "_captured_run_id": "r_d57122e426f7445b9c97bb628a48feae",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote college_schoolleavers_FULLNAME (4 rows, 12 columns).",
+    "NOTE: Wrote college_schoolleavers_MERGED (4 rows, 13 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

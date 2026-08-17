@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_uni_hesa_match",
+  "source_file": "initial/schoolleaver_uni_initial.sas",
+  "source_blob_sha": "d1c6a16f0594042e2c86b62bf63ce4894ef7f09d",
+  "source_commit": "df9aa35871aa36e046276b7779df05bb43fa149d",
+  "notes": "First half of the university wrangling script: HESA name-merge, identifier construction (soundex + scan + concat), the school-leaver/HESA identifier match, and the previnst-to-school_type/school_name lookup. Original reads hesasr18.names, hindstu.ay1819cor, work.impw8118 and work.impw3715 (external HESA/SFC libnames); replaced with small inline datalines carrying matching husid/ukprn/sexid/birthdte/previnst columns, sorted the same way the original PROC SORT steps do, so the merge and lookup logic run unmodified."
+}

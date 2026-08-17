@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_college_summary",
+  "source_file": "timeseries/college_combined.sas",
+  "source_blob_sha": "a91e46eb9c953e4679d871d969b7a34522fcac2d",
+  "source_commit": "df9aa35871aa36e046276b7779df05bb43fa149d",
+  "notes": "Closing section of the college time-series script: concatenate the two academic-year extracts and roll enrolments up by academic_year/SIMD-quintile/local-authority/college with PROC SUMMARY NWAY MISSING. Original builds the two year extracts from work.impw5952 and pmaupdat.postall1819/postall1718 (external SFC libnames); replaced with two small inline datasets shaped like the columns in the original KEEP= list (la_name, college_name, sg_quintile, enrol) so the concatenation and summary logic run unmodified. Added a PROC PRINT to show the rolled-up table."
+}
