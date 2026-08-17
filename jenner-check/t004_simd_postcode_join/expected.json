@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-17T12:33:00Z",
+  "_captured_run_id": "r_1856d06891d84bce9ff9741352616c48",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote merged_FINAL_SIMD1718 (5 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

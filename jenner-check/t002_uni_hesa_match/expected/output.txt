@@ -1,0 +1,9 @@
+                             HESA-matched school leavers with previnst-derived school type
+
+husid     ukprn      dateob              school_name      school_type  schoolleaver
+H0004  10007852  11/04/2000                                                       1
+H0003  10007803  29/09/2000  Buchanan High School     Local Authority             1
+H0001  10007762  03/02/2000  John Taylor High School  Local Authority             1
+H0005  10007800  22/11/1999  Edinburgh College        FE college                  0
+H0002  10007772  17/06/1999  Notre Dame High School   Independent                 1
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_simd_postcode_join",
+  "source_file": "timeseries/universities_smashed.sas",
+  "source_blob_sha": "15141ac95e58b153f5ba50a453138f28ec41ad42",
+  "source_commit": "df9aa35871aa36e046276b7779df05bb43fa149d",
+  "notes": "Closing section of universities_smashed.sas: compress the postcode into a join key, sort both sides, left-merge the SIMD (Scottish Index of Multiple Deprivation) deprivation-decile lookup by postcode, then collapse school_type down to Independent vs Local Authority. Original reads simd.gro19_publiclookup (external libname); replaced with a small inline SIMD lookup dataset and a small inline pre-merged extract carrying postcode/school_type/match columns, so the compress+merge+collapse logic runs unmodified."
+}

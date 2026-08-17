@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_college_match_soundex",
+  "source_file": "initial/schoolleaver_college_initial.sas",
+  "source_blob_sha": "d291500a4dfdee8d81a04a1a3a873598135e91bb",
+  "source_commit": "df9aa35871aa36e046276b7779df05bb43fa149d",
+  "notes": "First two thirds of the college wrangling script: soundex-based fuzzy fullname match between the school-leaver register and the college enrolment extract, followed by the sclass1-to-subject_1 lookup chain. Original reads work.impw6792 and pmaupdat.postall1819 (external SFC/SDS libnames); replaced with small inline datalines carrying matching Surname/Forename/DateOfBirth/Gender/scno/sclass1 columns so the merge and lookup logic run unmodified. Added a PROC PRINT to surface the matched+classified rows."
+}
